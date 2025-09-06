@@ -1,0 +1,6 @@
+print("Hello World!")
+name = input("What's your name? \n")
+print(f"Hello {name} welcome to my world")
+print("Sadly this world is kinda small")
+print("Looks like your at the end of this world don't worry I'll buid a bigger one later bye")
+input("Press enter to leave...")
